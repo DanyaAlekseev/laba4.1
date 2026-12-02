@@ -1,0 +1,6 @@
+target/
+.idea/
+*.iml
+dependency-reduced-pom.xml
+# файлы файловой БД H2 (создаются при запуске Main)
+data/
